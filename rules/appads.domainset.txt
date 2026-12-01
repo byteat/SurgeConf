@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-11-30T00:38:08Z
+# 生成时间：2026-12-01T08:40:41Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 933 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 161 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5798 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5813 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6957
+# 条目数：6972
 
 002777.xyz
 003store.com
@@ -539,6 +539,7 @@
 57573zubo36833.com
 57l2ng6r91.com
 588677.xyz
+58nr3b795t.com
 591520.xyz
 595image.com
 59j22m33n.com
@@ -893,6 +894,7 @@
 9fum.ifeng.com
 9g3yx40s6.com
 9ge9rc85r.com
+9gq160veo.com
 9h4lchgwh.com
 9i5x05ovp7.com
 9j9gc694o4.com
@@ -1562,6 +1564,7 @@ apricot48.com
 aq0vs4ftni.com
 aqc.gucheng.com
 aqi.wd.amberweather.com
+aqu61vxb4.com
 archetype32.top
 arithmetic48.top
 artjnley.com
@@ -2548,6 +2551,7 @@ e75liqii98.com
 e7x2ccuv9.com
 e81j0an3d.com
 e90m7tos2.com
+e9569c4ylc.com
 e9zrvermi.com
 ead2qybt9e.com
 eap.big5.enorth.com.cn
@@ -2807,6 +2811,7 @@ fmfrht.icu
 fmnmuuo7c.com
 fmnoaqebhe.com
 fnrvva9u4z.com
+fnrx51ueo.com
 fnsdycspg.com
 fnyfeds.com
 focas.jp
@@ -3280,6 +3285,7 @@ hfrkamhoz.com
 hg237nbher.com
 hgruknobpq.com
 hh.jiankang.com
+hh0vv1yh7i.com
 hhba03201kdh.com
 hhba03210kdh.com
 hhba03211kdh.com
@@ -3352,6 +3358,7 @@ htfaxfwqywzfdo.com
 hthelulyq.com
 htjkgmxcg.com
 htlwbn.icu
+htsqbw.com
 http-intake.logs.datadoghq.com
 httpdns.bilivideo.com
 httpool.com
@@ -3523,6 +3530,7 @@ infamouscomer.com
 infolinks.com
 information43.com
 ingamesads.gameloft.com
+injsbwqug6.com
 inmense.site
 inmobi.cn
 inmobi.net
@@ -4332,6 +4340,7 @@ multiple46.top
 multiplication29.top
 multiplicator98.com
 multiplier47.top
+multiply06.com
 multiww.com
 musclesaskewfeeding.com
 muxc8wxhv.com
@@ -4640,6 +4649,7 @@ open.kwaizt.com
 opendsp.vip
 openglass.tv
 operation67.com
+operator65.com
 operetta17.com
 opev2lhm7h.com
 opg4g472vl.com
@@ -5103,6 +5113,7 @@ r1owcxiy50.com
 r27y52dd7.com
 r2d2.aotter.net
 r30vhf31sv.com
+r3qyp7j9t4.com
 r40xff8q48.com
 r44r4l5na1.com
 r45jho6ug.com
@@ -5176,6 +5187,7 @@ reward-api.csjplatform.com
 rf10b9mq8.com
 rf23ecvf4.com
 rf7wv5iip.com
+rfi50ystf0.com
 rfk2ddbh9.com
 rg338ne0rt.com
 rgaagnida.com
@@ -5413,6 +5425,7 @@ shisanmaozser.com
 shiyaokejishanghai.com
 shiyifacaisalzc.com
 shiyiyuefalkjui.com
+shkxmeeweunguz.com
 shouldercommandmentlimitless.com
 show.kc.taotaosou.com
 shxubwa.xyz
@@ -6182,6 +6195,7 @@ volume68.top
 vophiptv.com
 vovvrpueuffrjw.com
 vpeebbq.com
+vptosc3zro.com
 vpw1lig85.com
 vpx4fmj4z6.com
 vpxyw6rbv3.com
@@ -6731,6 +6745,7 @@ yiunpfniv.com
 yjigiv1ic.com
 yk9t90dlfx.com
 ykad-data.youku.com
+ykevhhz9x.com
 ykfqztvfj.com
 yktj.yzz.cn
 ykxwn.com
