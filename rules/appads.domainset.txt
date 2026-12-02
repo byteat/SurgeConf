@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-01T08:40:41Z
+# 生成时间：2026-12-02T15:15:49Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 933 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 936 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 161 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5813 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5827 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6972
+# 条目数：6989
 
 002777.xyz
 003store.com
@@ -299,6 +299,7 @@
 26yj3wme9q.com
 27ocdto914.com
 283.laobanfa.com
+28fszdygm6.com
 29ruu0q5p.com
 29zle9rx4.com
 2agmk5mh07.com
@@ -567,6 +568,7 @@
 5enhjla7z.com
 5eyal1g5a9.com
 5f1qyi04vz.com
+5fth4fidc4.com
 5hdz1gnue.com
 5hebtbbgbo.com
 5hffr1p22j.com
@@ -586,6 +588,7 @@
 5ntq14y5y.com
 5p35xkp1p.com
 5p478n58i9.com
+5pziu06m3k.com
 5qnyx6k5w.com
 5qpogztzt.com
 5sghirlr5b.com
@@ -694,6 +697,7 @@
 6uw4lcf0qu.com
 6vspt720xf.com
 6w4ix4bxz1.com
+6x0gmnmz4.com
 6xu7at70ok.com
 6y10di5jko.com
 6zc7gvmavf.com
@@ -735,6 +739,7 @@
 7g6p21pmm.com
 7g761j2nc.com
 7hc5zpcv6.com
+7hls4nizt.com
 7ho8oc3svg.com
 7istqn6fh.com
 7iwxojx1s.com
@@ -1013,6 +1018,7 @@ a1ajfrk4i.com
 a2.xinhuanet.com
 a2pfs5k90i.com
 a2put.chinaz.com
+a2qdbb2eoa.com
 a3.jandan.net
 a4bbltm3u2.com
 a4j126meg3.com
@@ -1187,6 +1193,7 @@ adgrx.com
 adhitzads.com
 adhood.com
 adhub.porcino-kinoko.workers.dev
+adimage.bwton.com
 adimg.liba.com
 adinfo.tango.me
 adition.com
@@ -1340,6 +1347,7 @@ advertising.com
 advertur.ru
 advil.waze.com
 advombat.ru
+adwangmail.com
 adx-dre.op.hicloud.com
 adx-open-service.youku.com
 adx-os.bridgeoos.com
@@ -1792,6 +1800,7 @@ bi.yeshen.com
 bickiron84.com
 bickiron92.com
 biconcave27.top
+bid.buluken.com
 bidder.a11.vega.aurion11.io
 bidjora.com
 bidsms.com
@@ -2806,6 +2815,7 @@ fldlxx.icu
 fluentmobile.com
 flurry.cachefly.net
 flurry.com
+fly0g99vw.com
 flygo.ru
 fmfrht.icu
 fmnmuuo7c.com
@@ -3431,6 +3441,7 @@ i6nnwepgm.com
 i7bqmgn87.com
 i7kawpnwhb.com
 i7xkqmhjw.com
+i82jic36v.com
 i96wgz4nmy.com
 i97wqa881u.com
 i9oyj14fq.com
@@ -3692,6 +3703,7 @@ jollyspring.com
 josqdb7jn4.com
 jotedd.icu
 jozx7iukw8.com
+jp3a3a6nzf.com
 jp532fdo5.com
 jpg1.oss-cn-beijing.aliyuncs.com
 jpgupp8mi.com
@@ -3829,6 +3841,7 @@ kheejcqnll.com
 kheivutb.com
 kiosked.com
 kiuee8.com
+kiuys812v6.com
 kj4gddo30.com
 kje9v2ic57.com
 kjewt01aa.com
@@ -4336,6 +4349,7 @@ mtrcss.com
 mttpsy6666.cc
 mudguard68.com
 mukkoiigam.com
+multinomial25.com
 multiple46.top
 multiplication29.top
 multiplicator98.com
@@ -5313,6 +5327,7 @@ s.hisp.in
 s.zixuntop.com
 s002o2hkg.com
 s00hv1jp8.com
+s038i8oe9r.com
 s0khf11i8.com
 s0p6s02x28.com
 s1.dugoogle.com
@@ -5656,6 +5671,7 @@ tcmxmlu.com
 tcyudzjp.com
 tdlop7tsme.com
 tdlqxdwwpptpli.com
+te4k34oqgm.com
 teachscape.vo.llnwd.net
 tebv.cn
 tech.jiukang.org
@@ -6797,6 +6813,7 @@ yvdb.cn
 ywnrqpd.xyz
 ywxc.net
 yx1.managershare.com
+yxgpywaskxbogz.com
 yxtmums.com
 yxwg21lyyn.com
 yy17173.dtime.com
