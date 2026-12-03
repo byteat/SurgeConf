@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-02T15:15:49Z
+# 生成时间：2026-12-03T19:51:02Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 936 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 906 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 161 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5827 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5807 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6989
+# 条目数：6939
 
 002777.xyz
 003store.com
@@ -446,6 +446,7 @@
 444223564.xyz
 44b2zlch5q.com
 44ipavmq2n.com
+45myi5mxf.com
 4667gwyg1.com
 46q8oxohlt.com
 46y7erj0mw.com
@@ -516,6 +517,7 @@
 4y13js.work
 4yduy53ik.com
 4z48fqo12n.com
+4z6d2u4uu.com
 4zm6p17ppr.com
 5.ccutu.com
 5.gzfenda.com
@@ -1048,6 +1050,7 @@ aa7hzjsow.com
 aaa.tumanyi.com
 aafns.xyz
 aag.yahooapis.jp
+aar2axdd3.com
 aatkit.com
 aaxggkj.com
 ab.cnbanbao.com
@@ -2492,9 +2495,7 @@ dq827txpz.com
 dqgrr623c.com
 dqzooska.icu
 dqzuroorrt.com
-drawers06.com
 drawknife37.top
-drbbzzs.xyz
 dressing27.top
 drlagqnl.com
 drmcmm.baidu.com
@@ -2530,7 +2531,6 @@ dw3wytlo38.com
 dwchovra.com
 dwh3rjyzxj.com
 dwjlxiuio.com
-dwyeuy.com
 dwzhvtvgknfjty.com
 dxq8uuq0d.com
 dxzgwti.com
@@ -2843,7 +2843,6 @@ fpb1.kedabai.com
 fpbone.ihowguide.com
 fpdaltvqtunlhe.com
 fpgxyjv3h.com
-fpoyvjgdm.com
 fprrpv.icu
 fps3xggxro.com
 fpz4gr87mq.com
@@ -2897,7 +2896,6 @@ fx455rrt4b.com
 fx8rurzhbf.com
 fxab9iuprt.com
 fxjs.2541.com
-fxlcvd.icu
 fy1vifdn5.com
 fyber.com
 fyi1v4fcw3.com
@@ -2974,7 +2972,6 @@ gdyjs.com
 ge99lo1z2.com
 geav5man0.com
 geecradv.com
-geede.info
 geegad.com
 geet3xanxc.com
 gef153x1u.com
@@ -3097,7 +3094,6 @@ gohgn02241la.com
 gohgn02251la.com
 gohgn02261la.com
 gohgn03010la.com
-goi08150kh.com
 gold.szonline.net
 google-analytics.bi.owox.com
 google-analytics.com
@@ -3198,7 +3194,6 @@ gxqzz.7766.org
 gxvf.cn
 gybyxsy1588.com
 gycz2v4ch.com
-gynax.com
 gyoqnunyfy.com
 gz93n2pkh.com
 gzhkarwp9n.com
@@ -3286,8 +3281,6 @@ heoddikvdm.com
 heptagon54.com
 herculean57.com
 heuristic95.top
-heyzap.com
-hfisngksng.com
 hfparjrmndbvta.com
 hfqarnolmm.com
 hfr8l4ebdt.com
@@ -3335,15 +3328,12 @@ holder.com.ua
 holmesmind.com
 holxlriacffphq.com
 horribletrainer.com
-horsed44.com
 hotapi-va.isnssdk.com
 houotgk3m.com
-houseads-prod.elasticbeanstalk.com
 houseads.ttpsdk.info
 household35.top
 hp.taboola.com
 hpbxrvnentfrre.com
-hpfkvr.icu
 hpflxxdwnbvpda.com
 hq1.appsflyer.com
 hqeiwwnkce.icu
@@ -3473,9 +3463,6 @@ ifawj9hvvl.com
 ifb33zuqc.com
 ifnb6hfem.com
 ifvk56ft9o.com
-ig65.vip
-ig66.vip
-ig67.vip
 ihbkqdj55.com
 ihhuyvugv.com
 ii1.chajiaotong.com
@@ -3495,10 +3482,8 @@ images8.gaotie.cn
 imageshh.com
 imapi-sg.isnssdk.com
 img.0279.net
-img.175532.com
 img.263y.com
 img.3sjt.com
-img.911787.com
 img.ferlie.net
 img.qxwoiv.com
 img.yangshengtang123.com
@@ -3561,7 +3546,6 @@ insulator05.top
 insurance55.top
 inte.net
 inte.sogou.com
-integral-marketing.com
 intercede77.com
 intermarkets.net
 intowow.com
@@ -3771,7 +3755,6 @@ jxnwbnxslrjvds.com
 jxudh7t5cg.com
 jxvylwrra.com
 jy.zhongxues.com
-jybsb9oyss.com
 jygdb.com
 jyiwnb82b.com
 jynv.cn
@@ -3868,11 +3851,9 @@ kqgx3eyz7.com
 kqmz0ym0fo.com
 kqzyfj.com
 kr1cbkoow.com
-krbulhb.com
 kreirkaer.com
 krhi1dc7m.com
 krmxearc1.com
-krt.asycxtz.cn
 krutilka.net
 ksr6uu1mk.com
 ktgyslaux8.com
@@ -3919,7 +3900,6 @@ l8rbwdji18.com
 l9moubljmc.com
 l9qxrmda6.com
 lacunads.com
-lafacw.xyz
 lamtc2wny.com
 launcher.us.yeshen.com
 launches.appsflyer.com
@@ -3962,8 +3942,6 @@ lgaekait.com
 lgfktruknrjbxc.com
 lgh8ua4fj.com
 lgu7in90o.com
-lgvlbd.icu
-lh1dki82.com
 lh1tcfokni.com
 lh6s24tadl.com
 lhdkvvfmydrvhs.com
@@ -4171,7 +4149,6 @@ mathtag.com
 maticooads.com
 matrix.dailyinnovation.biz
 matwbp.iask.sina.com.cn
-maxesads.ru
 mazincike.com
 mb.gulongbbs.com
 mbfo10wjf.com
@@ -4212,7 +4189,6 @@ meendocash.com
 megaihargi.com
 meijxqop.com
 membrane68.com
-mernrza.com
 metamx.com
 metric-api.newrelic.com
 mg.32r.com
@@ -4231,9 +4207,11 @@ mhittahqa.com
 mhlxxxekfd.com
 mhmciof8ef.com
 mhukzoikt.com
+mhw00qjpn.com
 mi.gdt.qq.com
 mi1804pen.com
 mi1pbnrk8d.com
+mi2zs39i1.com
 mias92zmaf.com
 microscope9.com
 microwave97.com
@@ -4402,7 +4380,6 @@ n3567.com
 n4d3ev3m1.com
 n4kd6phdxw.com
 n4qrsf6x88.com
-n55ylc001.vip
 n5725.com
 n5a92p9zo.com
 n5ku61z6km.com
@@ -4453,7 +4430,6 @@ nenlnl.icu
 nenodhezm.com
 neraenyqq.com
 net.rayjump.com
-netavenir.com
 netseer.com
 netshelter.net
 networksdk.ssacdn.com
@@ -4504,7 +4480,6 @@ njawz0tlek.com
 njbilmh12.com
 njblnwm2ii.com
 njdwxxyem.com
-njhlvz.icu
 njri9gn72.com
 nkis.nikkei.com
 nkzpdrzccbpztg.com
@@ -4637,7 +4612,6 @@ ojn1zxz0ni.com
 ojobjjol7.com
 okeeblr.com
 okkkk.com
-okloib88.com
 okq2b5zjft.com
 ollsok.icu
 om1aq1t27.com
@@ -4682,7 +4656,6 @@ otgihnae.com
 other.appcpi.net
 otiladgyo.com
 oudw850vbx.com
-ouiokaq.top
 outsmart56.com
 ov3zaa6w0.com
 overboard27.com
@@ -4728,6 +4701,7 @@ p5jrngqnp.com
 p5regbg09.com
 p5si0mu8u7.com
 p66jed4iv.com
+p6kw8oizo.com
 p6q6qpze3f.com
 p74ugyuur.com
 p78vz5tcho.com
@@ -4819,8 +4793,6 @@ pincers55.com
 pipette22.top
 piplnlkmoandbq.com
 pitaltoid.com
-pithyiwgz.top
-pixel.admobclick.com
 pixel.rubiconproject.com
 pixoctopus.pixnet.net
 pj4til72yp.com
@@ -4841,7 +4813,6 @@ playwire.com
 plectrum53.top
 plzahxycoctjxq.com
 pm-widget.taboola.com
-pm.poqwua.cn
 pmpantdgzvttbk.com
 pmqhelkean.com
 pmt0g2rugw.com
@@ -5025,6 +4996,7 @@ qezkdby1jj.com
 qf21yrnmnk.com
 qf51ho9qtz.com
 qfc4ac1f6.com
+qfc8iw6zn.com
 qgckb3ov46.com
 qgreedreau.com
 qgvvtce98.com
@@ -5104,7 +5076,6 @@ qwnzzp50x.com
 qwsbegovo.top
 qwt9oyg741.com
 qwuylnl.com
-qxaz2xcw.com
 qxbpi331k.com
 qxwoiv.com
 qy4l27p9f.com
@@ -5184,7 +5155,6 @@ reluctance58.com
 remainder22.com
 remainder38.com
 remedyy46.com
-renrenkanpian.com
 reo682syw4.com
 report-stats.ad.jiguang.cn
 report.appmetrica.yandex.net.iberostar.com
@@ -5292,7 +5262,6 @@ rubrafoz.com
 rucksack85.top
 rugfrfji.win
 ruoky41k7a.com
-ruuaqkw.com
 ruziecoraz.com
 rva.outbrain.com
 rvbavxtjy.icu
@@ -5429,7 +5398,6 @@ shaquevip.oss-cn-zhangjiakou.aliyuncs.com
 share.gzdsw.com
 shareasale.com
 sharethrough.com
-sheilaqeb.com
 shelter57.com
 shieryuefajkix.com
 shili.downxia.com
@@ -5441,11 +5409,9 @@ shiyaokejishanghai.com
 shiyifacaisalzc.com
 shiyiyuefalkjui.com
 shkxmeeweunguz.com
-shouldercommandmentlimitless.com
 show.kc.taotaosou.com
 shxubwa.xyz
 shzzzz.dftoutiao.com
-sikncs.com
 silvermob.com
 similarity98.com
 sirsplajp.com
@@ -5463,6 +5429,7 @@ skt-asum.com
 sky.dunsuan.com
 sl2qzbsn5.com
 sledgehammer09.com
+slprwfs5k.com
 slz99md2o.com
 sm-cloud.yunsafe.top
 smarttag.rubiconproject.com
@@ -5647,7 +5614,6 @@ tapestry.tapad.com
 tapit.com
 tapjoy.com
 tapjoy.net
-tapone.jp
 tappx.com
 taproot44.com
 tapsell.ir
@@ -5703,7 +5669,6 @@ theretenoned.com
 theta.sogoucdn.com
 thetestpage.39.net
 thetrafficstat.net
-theweeklydonut.org
 thgh902ny.com
 thind-gke-euw.prd.data.corp.unity3d.com
 thj36m3dm.com
@@ -5719,7 +5684,6 @@ tibjwishrj.icu
 tigfvdr.com
 tightrope23.com
 tiktokpangle.us
-tiu6ij9yqn.com
 tivan.naver.com
 tizdfz.icu
 tizerclik.com
@@ -5885,7 +5849,6 @@ tx-kmpaudio.pull.yximgs.com
 tx99y.net
 txd8s0oif.com
 txh201a51k.com
-txhywh.cn
 txkepwuxr.com
 txpbvh.icu
 txru.cn
@@ -5924,7 +5887,6 @@ u25011.com
 u25022.com
 u33011.com
 u39q45jzoj.com
-u40pdqw.com
 u4h8saw19.com
 u4q3l5ksmw.com
 u55011.com
@@ -5967,7 +5929,6 @@ ufthraevuy.com
 uftokromta.com
 ufurlokhqd.com
 ufxs.cn
-ufz.doesxyz.com
 ug2k8bslb.com
 ug4x1tagz.com
 ug54oqjpqq.com
@@ -6003,7 +5964,6 @@ umengacs.m.taobao.com
 umengjmacs.m.taobao.com
 umhjh9rwe.com
 umini.shujupie.com
-umphek.com
 umqigvethe.com
 umrd62a7zy.com
 un.ubaike.cn
@@ -6015,7 +5975,6 @@ undertow52.top
 undertow88.com
 undm.qibulo.com
 unenviable89.com
-unicume.com
 union-wifi.com
 union.china.com.cn
 union.yihaodian.com
@@ -6026,7 +5985,6 @@ unknown47.top
 unqm8c9dfk.com
 unqvaof.xyz
 untitled.dwstatic.com
-up.ousabq.tech
 upk8rvnck.com
 upoll.umengcloud.com
 upsight.com
@@ -6065,7 +6023,6 @@ uxjw.cn
 uxkjxzq7wh.com
 uxnsiyuew.com
 uxtlrah.com
-uydeqs9.xyz
 uyfv.cn
 uyux77jurw.com
 uzhrtuyij.com
@@ -6092,7 +6049,6 @@ v700rtlhd.com
 v7mf6q1mx.com
 v84tz11w7.com
 v85ps46o4.com
-v8b9c0x1z2.sai7348.xyz
 v8fjvv9o3.com
 v8j1rkai1.com
 va3yq7si6w.com
@@ -6128,7 +6084,6 @@ velti.com
 ventriloquist46.com
 veq8qbwjh.com
 verboten84.top
-vernaellac.com
 vertigo52.top
 veta.naver.com
 veuf2obzc8.com
@@ -6202,7 +6157,6 @@ vmj428qvi4.com
 vmkp.cn
 vmn05pnuh.com
 vmyv.cn
-vniddlg.xyz
 vnlozunyvl.com
 vod-mplayer.sooplive.com
 vojolj.icu
@@ -6314,6 +6268,7 @@ w97nv5ibv4.com
 w9cvyte89.com
 w9p70nort.com
 wa.appsflyer.com
+wackighuqaposf.com
 waiads.com
 waioidmwg.com
 waj301k9sb.com
@@ -6370,7 +6325,6 @@ whlwcahw1x.com
 widespace.com
 wifytd4tlq.com
 wih5mo0586.top
-wildwist.com
 winnower18.top
 wisteria37.top
 wix-engage-visitors-prod-6.firebaseio.com
@@ -6381,7 +6335,6 @@ wk70ccjk1a.com
 wkduza2x10.com
 wkjwumtex3.com
 wkzw.me
-wl.uqwjdhgv.top
 wlemdl1yx.com
 wlgjz02mo.com
 wliiymn.icu
@@ -6399,6 +6352,7 @@ wnacammull.com
 wneia.iaskhot.com
 wo30sg1orn.com
 wo6h5tx8w.com
+wondering12.com
 wordego.com
 wowad.wow-classic.com
 wpsxwkz.com
@@ -6414,7 +6368,6 @@ ws.wenshenxiu.com
 ws9jdpz802.com
 wsa1ov5uo.com
 wsnxw6ihs.com
-wtraff.com
 wtreqnine.com
 wtrevvit.com
 wu2088-603.shop
@@ -6729,7 +6682,6 @@ ycikokryl.com
 yczl5qg8jr.com
 ydeyivh.xyz
 ydholdred.com
-ydxdg.xyz
 ydxgph.top
 ye3q5kjp8s.com
 yehrrtjop.com
@@ -6772,7 +6724,6 @@ ylkvxrimr.com
 yllix.com
 ylr1xn2b4i.com
 ym3jmnu05.com
-ymdxl.com
 ymmiyun.com
 yn68b5vn9.com
 ynkunarlg.com
@@ -6918,7 +6869,6 @@ zipobfrcbodrvq.com
 zisu.cn.com
 zitdymshto.icu
 zither89.com
-ziweuu.com
 ziwl05nrf1.com
 zj5mqsb06x.com
 zj7coeb5i.com
