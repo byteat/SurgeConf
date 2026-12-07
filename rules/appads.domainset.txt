@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-06T00:26:57Z
+# 生成时间：2026-12-07T00:30:55Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 906 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 161 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5830 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5842 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6962
+# 条目数：6974
 
 002777.xyz
 003store.com
@@ -263,6 +263,7 @@
 1uei2j0mz0.com
 1ujz59h62z.com
 1urjtp1t6.com
+1v8s1md377.com
 1vd2esrss.com
 1wo2fytcws.com
 1wxj1q0wo5.com
@@ -440,6 +441,7 @@
 40vhwswtr6.com
 412dyo1ef.com
 41vtzzt0s.com
+41y6xq3e4i.com
 42mu2c4akt.com
 42vaywaovr.com
 431kls9qsf.com
@@ -687,6 +689,7 @@
 6o719vq4x.com
 6ogiuks905.com
 6ovzwbq4o.com
+6oyp8fdhex.com
 6p6vcukqz.com
 6pmdcigfjy.com
 6px1vsaq0h.com
@@ -1816,6 +1819,7 @@ bidsopt.com
 bidswitch.net
 bigmobileads.com
 bikemanw.com
+bimbahnsgd.icu
 bimbutzhlm.icu
 binaqathh.com
 bio39rx7p0.com
@@ -2525,6 +2529,7 @@ duiwai.baidu.com
 dukwznn0x.com
 dumedia.ru
 dup.baidustatic.com
+durh8bqy5e.com
 duvm2tveip.com
 dv4ku.icu
 dv4o54c8p.com
@@ -2881,6 +2886,7 @@ fsxqfjkg.com
 ftdpjbzkeprjhs.com
 ftqn9wedv.com
 ftrgpdecexhzto.com
+fu9v9kac4f.com
 fukzsbkp8.com
 fuma8ligq.com
 fummd03je4.com
@@ -2944,6 +2950,7 @@ g6x2uvza37.com
 g86a0qbf1h.com
 g89eyc8a1.com
 g8nwdolod.com
+g94qqcmsqw.com
 g9cvic3khh.com
 ga1.3dmgame.com
 gadsme.com
@@ -3385,6 +3392,7 @@ hv3lixzlc.com
 hv7w3au49.com
 hvqyf.cn
 hw-ot-ad.a.yximgs.com
+hw8jjyemv9.com
 hweianpqxl.icu
 hweiopvvxd.icu
 hwrzdbokzdttry.com
@@ -4060,6 +4068,7 @@ lruqanolg.com
 lsdkrd95t.com
 lsoclwa.icu
 lt3f9p5ox2.com
+lt51ysm6y7.com
 ltbbjzwmdavdny.com
 ltdzz.com
 ltiekurv.com
@@ -5798,6 +5807,7 @@ trampoline12.com
 trapezium69.top
 trapezoid76.com
 travel44.top
+traveling76.com
 trc-events.taboola.com
 trc.taboola.com
 treatment11.top
@@ -6255,6 +6265,7 @@ w3.ting55.com
 w3fov7zal.com
 w4b52osbr5.com
 w4nw434j7n.com
+w4p6yyta9s.com
 w505cb.cc
 w505cb.com
 w510e2.com
@@ -6784,6 +6795,7 @@ ytralvbmto.com
 yuhn5w31n.com
 yuwenbin.host
 yvdb.cn
+ywasssvozjbewl.com
 ywnrqpd.xyz
 ywxc.net
 yx1.managershare.com
