@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-07T00:30:55Z
+# 生成时间：2026-12-08T06:12:44Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 906 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
-#      隐私/归因 SDK 161 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5842 条补足上限）
+#      隐私/归因 SDK 158 条；常见广告交易平台 70 条
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5859 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6974
+# 条目数：6989
 
 002777.xyz
 003store.com
@@ -81,6 +81,7 @@
 0l7t5qhb4.com
 0lai5bvkg.com
 0mkeb9vth.com
+0nbwsbpng.com
 0nh9bt6v6a.com
 0nyzdw2maq.com
 0oi1ej7mo.com
@@ -247,6 +248,7 @@
 1okxxe67d.com
 1ovzgs15u.com
 1p5j4qb3zc.com
+1phnr4w78.com
 1phyxws373.com
 1pt7wq8di.com
 1qkssfop4l.com
@@ -300,6 +302,7 @@
 26yj3wme9q.com
 27ocdto914.com
 283.laobanfa.com
+28bwhny67o.com
 28fszdygm6.com
 29ruu0q5p.com
 29zle9rx4.com
@@ -766,6 +769,7 @@
 7nb71ub2xi.com
 7nwt5qq78.com
 7oavaac8i.com
+7p03iazo3n.com
 7pe17z68y.com
 7q2701vx8e.com
 7qkm33t55.com
@@ -897,6 +901,7 @@
 999aa666bb.com
 999xx333kk.com
 99d8z9oqnu.com
+99mh2epeb.com
 9a4v0clpi.com
 9bialak0c.com
 9ck9umcyvt.com
@@ -1500,6 +1505,7 @@ aomsitf.com
 aopytfhhfc.com
 aousjfw8z.com
 ap.smardroid.com
+apbt38tex.com
 api-a.op-mobile.opera.com
 api-ad-adapter.wps.com
 api-ad-callback.falconnet.app
@@ -1614,8 +1620,6 @@ attr.appsflyersdk.com
 attribution.airbridge.io
 attribution.batesfootwear.com
 attribution.grasshoppers.com
-attribution.hushpuppies.com
-attribution.keds.com
 attribution.lebara.com
 attribution.sperry.com
 attribution.tescomobile.com
@@ -2212,6 +2216,7 @@ cpro.baidustatic.com
 cpro.bdrmb.cn
 cpro.xixiliya.cn
 cpro.zol.com.cn
+cpsfouymcpbmur.com
 cpvx.cn
 cpxzyul.com
 cq2f5kn85c.top
@@ -2620,6 +2625,7 @@ ejiwvof.icu
 ejunshi.com
 ek946br7uy.com
 eklzt1bvv.com
+eknpl8bhz.com
 ekpafzj.com
 ekpsn3kja.com
 el2m3qr7v.com
@@ -4048,6 +4054,7 @@ loleteal.com
 lomvmz5ze3.com
 lonarzelq.com
 look.kfiopkln.com
+loqeuzassx.icu
 love.furenkeji.com
 lp340p7czf.com
 lp70zi3ou3.com
@@ -4161,6 +4168,7 @@ mapbbqy.com
 market.178.com
 market.21cn.com
 market.duowan.com
+marketing.bluekai.com
 marketing.mangacopy.com
 marketinginfo.ticketreturn.com
 mascara21.top
@@ -4841,6 +4849,7 @@ pmpantdgzvttbk.com
 pmqhelkean.com
 pmt0g2rugw.com
 pn.ybp.yahoo.com
+pn42gxzur.com
 pn9f3utrxu.com
 pnlx1ofua.com
 pnpq9y4te.com
@@ -5366,6 +5375,7 @@ sausage34.com
 saxophone90.top
 saymedia.com
 sbbd1.qulishi.com
+sbjwi560s.com
 sbpb1.chuiyue.com
 sbpb1.qulishi.com
 sbvpsl7wxa.com
@@ -5558,6 +5568,7 @@ std72yw0s.com
 ste000u5mk.com
 stepladder10.top
 stepladder46.top
+sticking09.com
 stitches08.com
 stream.spongead.com
 stringent19.com
@@ -5679,6 +5690,7 @@ tempest33.com
 terndzbaritzpw.com
 tetiaetwg.com
 tetrahedron55.com
+textbook98.com
 tezeoddo.com
 tf.360.cn
 tfgfgtm.com
@@ -5708,6 +5720,7 @@ thresher30.com
 thuk8hg48.com
 thvptb.icu
 ti1nmd09a.com
+tibjkdhsma.icu
 tibjwishrj.icu
 tigfvdr.com
 tightrope23.com
@@ -5718,6 +5731,7 @@ tizerclik.com
 tjfskxz0t6.com
 tjgssn.com
 tjhi6gplu.com
+tjn.twojpush.pl
 tjv251109ads.com
 tjv260529xxx.com
 tk.504pk.com
@@ -6072,7 +6086,9 @@ v2bo21e4k.com
 v2e5kim4o.com
 v3ekghfm2l.com
 v3pnvck24.com
+v4hxv1tw0.com
 v4ox630nia.com
+v533u5akce.com
 v53groc9v.com
 v5rv8mnfk.com
 v62hjyw4o.com
@@ -6420,8 +6436,6 @@ wvzd.cn
 wwavo59q3.com
 www-google-analytics.l.google.com
 www.adbert.com.tw
-www.attribution-day.com
-www.attributionday.com
 www.measurement.mypopsockets.us
 www.measurement.popsockets.com
 www5.oss-cn-hangzhou.aliyuncs.com
@@ -6443,6 +6457,7 @@ wyzq.rehuwang.com
 wz2jy3t94.com
 wzehmoil.com
 wzjs1.oss-accelerate.aliyuncs.com
+wzwkckcqfmpmil.com
 x.yaohuo.me
 x01omk083.com
 x0b5edl6u.com
