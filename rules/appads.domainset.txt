@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-08T06:12:44Z
+# 生成时间：2026-12-09T03:52:41Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 906 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5859 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5868 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6989
+# 条目数：6998
 
 002777.xyz
 003store.com
@@ -269,6 +269,7 @@
 1vd2esrss.com
 1wo2fytcws.com
 1wxj1q0wo5.com
+1x15x8gcn.com
 1y55vfy87.com
 1zdywcgmlt.com
 1zw5kzrzjm.com
@@ -709,6 +710,7 @@
 6vspt720xf.com
 6w4ix4bxz1.com
 6x0gmnmz4.com
+6xegvp2jai.com
 6xu7at70ok.com
 6y10di5jko.com
 6zc7gvmavf.com
@@ -909,6 +911,7 @@
 9dl3w12u5.com
 9ep0z3su1e.com
 9eys3zjja.com
+9f0v3lpzag.com
 9fcoh811c.com
 9fum.ifeng.com
 9g3yx40s6.com
@@ -1674,6 +1677,7 @@ b7f6867m0u.com
 b7ijghyla1.com
 b7pgs2ifvq.com
 b7sw62.pingshu8.xyz
+b80seixz08.com
 b80wsvgkfc.com
 b8mnb9ke9z.com
 b8o9c4s42l.com
@@ -2703,6 +2707,7 @@ eventlog.outbrain.com
 events.appsflyer.com
 everestop.io
 evidence20.com
+evpp1ve9p.com
 evpxl9a8h.com
 evrmwlh0dl.com
 evycvuy.icu
@@ -5211,6 +5216,7 @@ rgaagnida.com
 rgdnlzsth.icu
 rgoxcknehm.com
 rgt8qby8k.com
+rgwh5935ta.com
 rgzz3rs.icu
 rhaol5omof.com
 rhiolf.cn
@@ -5301,6 +5307,7 @@ rva.outbrain.com
 rvbavxtjy.icu
 rvdkjn.icu
 rw56y62bgg.com
+rwh65noknu.com
 rwhyrlb8r2.com
 rwilwcovop.icu
 rwjfbjhktsftpe.com
@@ -5494,6 +5501,7 @@ spanner44.com
 spatula91.com
 spatula93.top
 spcode.baidu.com
+specific34.com
 speee-ad.akamaized.net
 spellbind33.com
 splash-ad.classting.com
@@ -5626,6 +5634,7 @@ t298jlqqf.com
 t2at47l6r.com
 t2f3pqd40.com
 t2q0gv7zjg.com
+t2yaew3kt1.com
 t4s8t6p39.com
 t57u6anx2.com
 t5a64j1v4.com
