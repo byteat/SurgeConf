@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-09T03:52:41Z
+# 生成时间：2026-12-10T07:50:25Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 906 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 907 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5868 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5874 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6998
+# 条目数：7005
 
 002777.xyz
 003store.com
@@ -45,6 +45,7 @@
 078pwrxpbg.com
 08137tabw.com
 086123.xyz
+08heb61d3.com
 08pkgxft0u.com
 08su45co5x.com
 0a1t46qpf.com
@@ -629,6 +630,7 @@
 605abezk8.com
 609999.xyz
 60cxjeiyq.com
+610ci4yu5.com
 61fjluqray.com
 629jpgi3i.com
 644446.com
@@ -2498,6 +2500,7 @@ dneimig.com
 dnminullwq.com
 dnnxq2b16.com
 do7gsv4xsf.com
+dofmwousyu.icu
 dogwood96.com
 dollphoin.site
 donwgdsqq.com
@@ -4691,6 +4694,7 @@ oratorio77.com
 os.scmpacdn.com
 otgihnae.com
 other.appcpi.net
+otidapi.com
 otiladgyo.com
 oudw850vbx.com
 outsmart56.com
@@ -6053,6 +6057,7 @@ usp1.baidu.com
 uspe4j25v6.com
 usqok.cn
 usrxtmy.com
+usv1go6q0.com
 ut5hnwzebu.com
 utmtmkfjbitxzlhijfce.top
 utop.umengcloud.com
@@ -6483,6 +6488,7 @@ x3p7c2tvda.com
 x42zfctilh.com
 x4bxnav4g.com
 x4hu95mh0t.com
+x5tvs1t32.com
 x6d93mku0.com
 x6kd8l204b.com
 x70wk5e54.com
@@ -6624,6 +6630,7 @@ xopldz.icu
 xoqloz3tk.com
 xoqsxdpx.xyz
 xoxitt.icu
+xp1k3ntqj.com
 xpjcg.oss-accelerate.aliyuncs.com
 xpzodh.icu
 xqhfb9hzrs.com
