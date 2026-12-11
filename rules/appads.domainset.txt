@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-10T07:50:25Z
+# 生成时间：2026-12-11T09:21:59Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 907 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5874 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5879 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7005
+# 条目数：7010
 
 002777.xyz
 003store.com
@@ -911,6 +911,7 @@
 9ck9umcyvt.com
 9dehzr5d2i.com
 9dl3w12u5.com
+9e09x6pgkh.com
 9ep0z3su1e.com
 9eys3zjja.com
 9f0v3lpzag.com
@@ -2023,6 +2024,7 @@ c7bijgz6zr.com
 c8.net.ua
 c81.ipanocloud.com
 c8q27tqnaw.com
+c8usy2ixx.com
 c918sslye.com
 c9pgryrmt4.com
 ca.yangshengtv.com
@@ -3075,6 +3077,7 @@ gjzpwnuifk.com
 gk1.582582.com
 gk1.zjbiz.net
 gkhergik.com
+gkhvwn.com
 gklsfigkom.com
 gkryjuqq3.com
 gkuresx.com
@@ -5421,6 +5424,7 @@ secretaire97.com
 seductive37.top
 seijlfsx.com
 semicircle59.com
+seminar87.com
 senior82.com
 sensors.larkplayerapp.com
 sensorsdata-datasink.stardust-tv.com
@@ -5479,6 +5483,7 @@ slprwfs5k.com
 slz99md2o.com
 sm-cloud.yunsafe.top
 smarttag.rubiconproject.com
+smashing64.com
 smilered.com
 smkqwa.icu
 smqg05dab.com
