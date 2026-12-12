@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-11T09:21:59Z
+# 生成时间：2026-12-12T09:51:42Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 907 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5879 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5886 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7010
+# 条目数：7017
 
 002777.xyz
 003store.com
@@ -347,6 +347,7 @@
 2p3ebtxsp.com
 2pbskwnni.com
 2pqma2nuv.com
+2q09zlupl7.com
 2r1jqii2c.com
 2r2zhs64a7.com
 2s5rm8cz8p.com
@@ -689,6 +690,7 @@
 6mdgv1kmj.com
 6mrhrbfqw9.com
 6mujth3wgx.com
+6n2443d64.com
 6n528aywi9.com
 6o04ylee62.com
 6o2k80jf8w.com
@@ -1450,6 +1452,7 @@ ajjo5hsvlp.com
 ajvznxaox.com
 ak7ko01zs.com
 akcuqkr.com
+akh4js54f.com
 aktrack.pubmatic.com
 akuohvb4u.com
 al.newxue.com
@@ -1992,6 +1995,7 @@ c.tvsou.com
 c.vrvm.com
 c0leri9om.com
 c0nmelm3y2.com
+c0udfslov.com
 c0xz0b2dy.com
 c1.4qx.net
 c1.chajiaotong.com
@@ -5209,6 +5213,7 @@ rescission77.top
 reservation35.top
 resource.baomihua.com
 restartad.com
+restroom23.com
 retrieval-bd.duote.com
 reversible68.com
 revocation30.com
@@ -6627,6 +6632,7 @@ xmm.wxc.cc
 xn--2ss830adjbqy7h.xn--fiqs8s
 xnemz1rc5j.com
 xnm4x0ali.com
+xnnz4zl7q.com
 xnrinp.icu
 xo2ra1fu7.com
 xo60kab7yv.com
@@ -6749,6 +6755,7 @@ ybcnvqf.cn
 yc-ads.s3.amazonaws.com
 ycglik.icu
 ycikokryl.com
+ycrzo5n1vj.com
 yczl5qg8jr.com
 ydeyivh.xyz
 ydholdred.com
