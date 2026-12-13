@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-12T09:51:42Z
+# 生成时间：2026-12-13T07:41:32Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 907 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5886 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5892 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7017
+# 条目数：7023
 
 002777.xyz
 003store.com
@@ -811,6 +811,7 @@
 85270jylmzsym.top
 86k3uw8q98.com
 86o5bui4n.com
+86w26080j6.com
 876920.com
 877mcpiom.com
 87uq.com
@@ -2584,6 +2585,7 @@ e3j60qqdk.com
 e4iwtfza99.com
 e4qn0um0b.com
 e59x4phq3a.com
+e5er9tfyh.com
 e68k5d1yw6.com
 e75liqii98.com
 e7x2ccuv9.com
@@ -3733,6 +3735,7 @@ jp532fdo5.com
 jpg1.oss-cn-beijing.aliyuncs.com
 jpgupp8mi.com
 jptifzvqhanvha.com
+jpui6adfde.com
 jpush.io
 jpzbjh.icu
 jq5ls14m0.com
@@ -5207,6 +5210,7 @@ remedyy46.com
 reo682syw4.com
 report-stats.ad.jiguang.cn
 report.appmetrica.yandex.net.iberostar.com
+represent27.com
 reqde.sooplive.com
 requisite57.com
 rescission77.top
@@ -6400,6 +6404,7 @@ wifytd4tlq.com
 wih5mo0586.top
 winnower18.top
 wisteria37.top
+wityd3uuym.com
 wix-engage-visitors-prod-6.firebaseio.com
 wj.jiancai365.cn
 wj8i1rlp2b.com
@@ -6689,6 +6694,7 @@ xwpmbxdwlkrfzo.com
 xxfjhbiuwyphdi.com
 xxhfuaek.icu
 xxp4802or.com
+xxrcueex1.com
 xxsmad7.com
 xxsmtz1.com
 xxsmtz2.com
