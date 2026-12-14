@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-13T07:41:32Z
+# 生成时间：2026-12-14T08:08:47Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 907 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5892 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5902 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7023
+# 条目数：7033
 
 002777.xyz
 003store.com
@@ -442,7 +442,9 @@
 3x1ry6we9.com
 3xeedcdci.com
 3xeo00tqz.com
+3yj762zel0.com
 3ylj411rdn.com
+40c0tbqi5f.com
 40nao7anx6.com
 40vhwswtr6.com
 412dyo1ef.com
@@ -2108,6 +2110,7 @@ cengqinglin.cn
 ceremony79.com
 cf-ads.pinger.com
 cf7xvu3z6z.com
+cfq892pkj.com
 cfssi03yg3.com
 cftiqxg3mp.com
 cg38hrusov.com
@@ -2570,6 +2573,7 @@ dytuj6zs26.com
 dyv86qq19o.com
 dz6xqe19d2.com
 dzihsqn.icu
+dzpk40da28.com
 dzpu6za66svjl.cloudfront.net
 dzz8yyd41.com
 e-planning.net
@@ -2630,6 +2634,7 @@ egvhd2ggc1.com
 egvnfpnb31.com
 ehcecws.com
 ehh91kb6ic.com
+ehkyqsuth.com
 ehsf5afviv.com
 ehvkaakviw.com
 ei6udchhys.com
@@ -2905,6 +2910,7 @@ fsmnmorgb.com
 fsuooh.cc
 fsxpdfugtwrzde.com
 fsxqfjkg.com
+ft114i56v.com
 ftdpjbzkeprjhs.com
 ftqn9wedv.com
 ftrgpdecexhzto.com
@@ -3509,6 +3515,7 @@ ihbkqdj55.com
 ihhuyvugv.com
 ii1.chajiaotong.com
 ii4mju7bta.com
+ii632z81q4.com
 iia1.pikacn.com
 iiahutvaa.com
 iklparx8i.com
@@ -4756,6 +4763,7 @@ p6kw8oizo.com
 p6q6qpze3f.com
 p74ugyuur.com
 p78vz5tcho.com
+p7kgoxrho.com
 p7w3bmhmns.com
 p8u.hinet.net
 p8v8ww8rs.com
@@ -5186,6 +5194,7 @@ rdgck4jo4.com
 rdntpbeivqbjhi.com
 re.taotaosou.com
 re0rlupcz.com
+reception88.com
 recount57.com
 rectangle20.com
 rectangle99.com
@@ -5271,6 +5280,7 @@ rn30y7u7h.com
 rnikvuneo.com
 rnrjpr8gc.com
 rnvwzd0t9.com
+rnzmwexic.com
 robin-flow.com
 rofnjd.icu
 roj7ah16d.com
