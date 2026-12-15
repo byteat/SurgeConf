@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-14T08:08:47Z
+# 生成时间：2026-12-15T14:19:01Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 907 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 908 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
-#      隐私/归因 SDK 158 条；常见广告交易平台 70 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5902 条补足上限）
+#      隐私/归因 SDK 157 条；常见广告交易平台 71 条
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5914 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7033
+# 条目数：7046
 
 002777.xyz
 003store.com
@@ -42,6 +42,7 @@
 06evyxnibl.com
 06f2egypr.com
 06hkgn0jl3.com
+06t61ogyqt.com
 078pwrxpbg.com
 08137tabw.com
 086123.xyz
@@ -658,6 +659,7 @@
 68tkaiaji.com
 6a4oabslx.com
 6acupxubky.com
+6aerim5udv.com
 6aontlsdf.com
 6aoodbdx94.com
 6aqqzbehy.com
@@ -690,6 +692,7 @@
 6lpm5zq6t3.com
 6mdf9teiz.com
 6mdgv1kmj.com
+6mfdtibxf1.com
 6mrhrbfqw9.com
 6mujth3wgx.com
 6n2443d64.com
@@ -2345,6 +2348,7 @@ d6er6wrvw.com
 d6gsujd8v.com
 d6odox96rf.com
 d6y6etzkk.com
+d7hjyj6s02.com
 d7rn5gu7i2.com
 d7w6tvhhww.com
 d7ynwsj5l.com
@@ -2938,6 +2942,7 @@ fx8rurzhbf.com
 fxab9iuprt.com
 fxjs.2541.com
 fy1vifdn5.com
+fyaxqe5gn.com
 fyber.com
 fyi1v4fcw3.com
 fyosies.icu
@@ -3143,6 +3148,7 @@ google-analytics.bi.owox.com
 google-analytics.com
 googleadservices.com
 goqix4lm5.com
+gori.zetapad.com
 goshare-fleet-ads.s3.ap-southeast-1.amazonaws.com
 gotadd.cn
 goto.www.iciba.com
@@ -3359,6 +3365,7 @@ hizechizr.com
 hjjwxb.icu
 hjkhxfh.360doc.cn
 hjlra23r7r.com
+hkai.io
 hkplzozwl.com
 hl.dyq.cn
 hlbitfukldzbrk.com
@@ -3510,6 +3517,7 @@ ifawj9hvvl.com
 ifb33zuqc.com
 ifnb6hfem.com
 ifvk56ft9o.com
+iggdf88.com
 igidx20u6.com
 ihbkqdj55.com
 ihhuyvugv.com
@@ -3946,6 +3954,7 @@ l4otxc.com
 l5pv793tm.com
 l6906qxga.com
 l6h17ybxe.com
+l7n5uc7at.com
 l8opsdgim.com
 l8rbwdji18.com
 l9moubljmc.com
@@ -4477,6 +4486,7 @@ ndbgngx6m.com
 ndd3wvq0cw.com
 ndhfz9zw2.com
 ndpfxnu.com
+nduvmxrh.com
 nearbyad.com
 necessitate22.com
 nehpjdjqbafnvm.com
@@ -4914,6 +4924,7 @@ preitem.wshareit.com
 prelude69.com
 presage.io
 prescription55.top
+prescription64.com
 pretension48.top
 preuquqre.com
 prismriotads.com
@@ -4931,6 +4942,7 @@ profitablecpmratenetwork.com
 projecta-common-1258344701.file.myqcloud.com
 prologue23.com
 promo-images.ttpsdk.info
+promo.psvgamestudio.com
 promontory32.com
 promoted.sndcdn.com
 promoted.soundcloud.com
@@ -5806,7 +5818,6 @@ tlq8ufqddj.com
 tlre4aso7.com
 tluutoido.com
 tlvbtryetgppha.com
-tlzqr.datadoghq.com
 tm1.hoiplay.com
 tmea116.oss-cn-beijing.aliyuncs.com
 tmkfjbitxzlhijfcenxe.top
@@ -6313,6 +6324,7 @@ w11.zhongkaohelp.com
 w18.9939.com
 w19lu17a2.com
 w1irjtvdt4.com
+w2byxi37n.com
 w2q5p09n8.com
 w2qyyljk71.com
 w3.ting55.com
@@ -6640,6 +6652,7 @@ xkum.cn
 xkverkik38.com
 xlekg58lub.com
 xlljnxnyhrprhw.com
+xlppzplwridpru.com
 xlx2ddw4f.com
 xmggucgmy.com
 xmgi1tqka.com
