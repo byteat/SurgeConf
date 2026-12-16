@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-15T14:19:01Z
+# 生成时间：2026-12-16T08:45:51Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 908 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 157 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5914 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5924 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7046
+# 条目数：7056
 
 002777.xyz
 003store.com
@@ -603,6 +603,7 @@
 5ntq14y5y.com
 5p35xkp1p.com
 5p478n58i9.com
+5pb5kbx4i5.com
 5pziu06m3k.com
 5qnyx6k5w.com
 5qpogztzt.com
@@ -2954,6 +2955,7 @@ fzbaqs9f1.com
 fzczw7.site
 fzddxwb7y3.com
 fziydh0npy.com
+fznmt5c71b.com
 fzu7rg.site
 g.3lian.com
 g.gegeyingshi.com
@@ -3879,6 +3881,7 @@ kgaviuu42.com
 kgdp030vm1.com
 kgihdv57il.com
 kgou4s5dz.com
+kh60iqag4.com
 kheejcqnll.com
 kheivutb.com
 kiosked.com
@@ -3929,6 +3932,7 @@ kve026cks7.com
 kvfskyv6h7.com
 kvg2q75ps.com
 kvno4qgv8n.com
+kvrpzamc.com
 kvwssal.icu
 kvxc7buwv3.com
 kvzscvzk0t.com
@@ -4768,6 +4772,7 @@ p5doaulee2.com
 p5jrngqnp.com
 p5regbg09.com
 p5si0mu8u7.com
+p5y45sk1v3.com
 p66jed4iv.com
 p6kw8oizo.com
 p6q6qpze3f.com
@@ -4823,6 +4828,7 @@ penknife47.com
 penknife87.com
 penxiangge.com
 pepwpv.icu
+perceptive47.com
 perf-events.cloud.unity3d.com
 performance89.com
 periscope73.com
@@ -4873,6 +4879,7 @@ pkk1.zuimeiniwo.com
 pkpmhr2gw.com
 pkwnpgsex.com
 pkytxfiin.com
+pl3quqopi.com
 pl53l7tyw.com
 pl7ncaj0b.com
 plateau77.com
@@ -6121,6 +6128,7 @@ uyfv.cn
 uyux77jurw.com
 uzhrtuyij.com
 uzrtgekpw.com
+uzsp2p4ca8.com
 uzt7ud70j1.com
 v.kidoz.net
 v0su9ogte.com
@@ -6705,6 +6713,7 @@ xue.zbyw.cn
 xueaaaw.cn
 xuexi.hydcd.com
 xulizui6.com
+xunlaot.com
 xv62yli8iz.com
 xvbwjd.icu
 xvhttu3c9.com
@@ -7011,6 +7020,7 @@ zodflbjwjyzxjg.com
 zolcot122t.com
 zoly.tech
 zoom.zshu.net
+zotdqyanon.icu
 zp8roiukic.com
 zpgb.cn
 zptfrxoaumxhnu.com
