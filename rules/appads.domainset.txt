@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-17T00:30:28Z
+# 生成时间：2026-12-17T22:23:08Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 908 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 910 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 157 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5926 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5937 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7058
+# 条目数：7071
 
 002777.xyz
 003store.com
@@ -779,6 +779,7 @@
 7mxn77h4vr.com
 7na721c64.com
 7nb71ub2xi.com
+7ndwfkyel.com
 7nwt5qq78.com
 7oavaac8i.com
 7p03iazo3n.com
@@ -1542,6 +1543,7 @@ api.bridgeoos.com
 api.brs.intl.miui.com
 api.cloudmobi.net
 api.fusepowered.com
+api.haobird.site
 api.itpub.cloud
 api.kickoffo.site
 api.mediation.amberweather.com
@@ -1628,6 +1630,7 @@ atl0g02nj.com
 atm.youku.com
 ato.tooopen.com
 atpm.cn
+atpobfe1y.com
 attainder41.com
 attendant36.top
 atti.com
@@ -2241,6 +2244,7 @@ cpvx.cn
 cpxzyul.com
 cq2f5kn85c.top
 cq5nsp7kya.com
+cqdkxp5fh.com
 cqg8zmtt3.com
 cqoqpcc.icu
 crayon.meishichina.com
@@ -2294,6 +2298,7 @@ cvd2jag5ru.com
 cvmnq9cre.com
 cvpl9qbz6.com
 cvpovse.com
+cwi7dgpfj.com
 cxafybp.com
 cxgfq.pinlue.com
 cxsh.cn.com
@@ -3081,6 +3086,7 @@ ggxwb.miguvideo.com
 ghaudhur.com
 ghghgf.51dongshi.com
 ghghgf.xuexiwa.com
+ghjyujgygjk.live
 ghjyw4h23.com
 ghovvadv.com
 ght2bvin1.com
@@ -4258,6 +4264,7 @@ meendocash.com
 megaihargi.com
 meijxqop.com
 membrane68.com
+meta.rtb.hurelax.com
 metamx.com
 metric-api.newrelic.com
 mg.32r.com
@@ -4735,6 +4742,7 @@ ov3zaa6w0.com
 overboard27.com
 overcoat55.top
 overflow33.com
+overnight22.com
 overture34.top
 ovgadhtcyvak.in
 owqbirykia.com
@@ -5124,6 +5132,7 @@ qnywphp.forum
 qnywsrc.buzz
 qo66feqfhs.com
 qoa0vy22fy.com
+qobbt.top
 qphlllvgt.com
 qpvrutah.com
 qq2tdd0xx.com
@@ -6132,6 +6141,7 @@ uzhrtuyij.com
 uzrtgekpw.com
 uzsp2p4ca8.com
 uzt7ud70j1.com
+uzyywphj4.com
 v.kidoz.net
 v0su9ogte.com
 v0v9ko8q4.com
@@ -6170,6 +6180,7 @@ vbhbzhjaeudztw.com
 vbjmrh.cn
 vbunpfvdn.com
 vbw3q6jxn.com
+vcbqs4tmw.com
 vchhgjkbod.icu
 vclunl.icu
 vcsc1fp2f.com
@@ -6919,6 +6930,7 @@ z2ubj8bpk.com
 z2uyyp069d.com
 z3uf7yie2f.com
 z3vkcnj9f.com
+z49u4h2o5.com
 z4tnhm97b.com
 z5c4tnjw6p.com
 z5mw4v9g1a.com
@@ -6939,6 +6951,7 @@ zaxffxesykzvfs.com
 zb4ohbnsf9.com
 zbeh6v9jj.com
 zbgoyqs.xyz
+zbhuafx.com
 zbmeerconq.com
 zbrtnv.icu
 zbyfef74e.com
