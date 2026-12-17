@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-16T08:45:51Z
+# 生成时间：2026-12-17T00:30:28Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 908 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 157 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5924 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5926 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7056
+# 条目数：7058
 
 002777.xyz
 003store.com
@@ -3727,6 +3727,7 @@ jioads.akamaized.net
 jixgkxfhfp.icu
 jixgylusaz.icu
 jiz4pa4hu.com
+jj0vthns6k.com
 jj5zwmzcze.com
 jjl4eob8mm.com
 jjnyzeck.icu
@@ -4669,6 +4670,7 @@ og2ebeuxa.com
 og7231kq7.com
 ogads-pa.clients6.google.com
 ogpdgve4v.com
+oh4jvaxpas.com
 ohdaqtkuvnt.in
 ohlanaizn.com
 oi0wm8b09.com
