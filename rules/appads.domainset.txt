@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-17T22:23:08Z
+# 生成时间：2026-12-18T22:19:00Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 910 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 919 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
-#      隐私/归因 SDK 157 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5937 条补足上限）
+#      隐私/归因 SDK 156 条；常见广告交易平台 71 条
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5947 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7071
+# 条目数：7089
 
 002777.xyz
 003store.com
@@ -95,6 +95,7 @@
 0s5qb3rfz.com
 0tc1bdbgsm.com
 0tkwnl1cw.com
+0tzyd4dq8c.com
 0u9w05cxo.com
 0v0qj9fnwf.top
 0vpekhux1f.com
@@ -1542,6 +1543,7 @@ api.branch.io
 api.bridgeoos.com
 api.brs.intl.miui.com
 api.cloudmobi.net
+api.fanzz.tech
 api.fusepowered.com
 api.haobird.site
 api.itpub.cloud
@@ -1605,6 +1607,7 @@ appwall.tv2phone.cn
 apricot48.com
 aq0vs4ftni.com
 aqc.gucheng.com
+aqcgskboy0.com
 aqi.wd.amberweather.com
 aqu61vxb4.com
 archetype32.top
@@ -1908,6 +1911,7 @@ braagniddp.com
 branch20.top
 brb3mb25zg.com
 brealtime.com
+bridge.beteen.tech
 bridge32.top
 briefcase95.com
 brirriek.com
@@ -2629,6 +2633,7 @@ edrakiber.com
 edu.jiukang.org
 eduad.baidu.com
 edyr2ip7zg.com
+edyt1mcjm4.com
 ee.shixunwang.net
 eevfstl1n.com
 efg.zle.com
@@ -3612,6 +3617,7 @@ insurance55.top
 inte.net
 inte.sogou.com
 intercede77.com
+interesting44.com
 intermarkets.net
 intowow.com
 invalidation93.com
@@ -3753,6 +3759,7 @@ jo9q3dhqf.com
 jollyspring.com
 josqdb7jn4.com
 jotedd.icu
+joxgcqnnao.icu
 jozx7iukw8.com
 jp3a3a6nzf.com
 jp532fdo5.com
@@ -4033,7 +4040,6 @@ ljyzic8cr.com
 lk0v8teerw.com
 lk54dfg87.com
 lkhmlx.icu
-lklfwu-inapps.appsflyersdk.com
 lkpda6xuy.com
 lkpjbr.icu
 lkpseyc3d.com
@@ -4208,6 +4214,7 @@ main.jiukang.org
 mall0.qiyipic.com
 manage.com
 manage.wdfans.cn
+manartrol.online
 manifest97.com
 mapbbqy.com
 market.178.com
@@ -4574,6 +4581,7 @@ nnuc.cn
 nnvx.cn
 no4k35w6zy.com
 no99z05m4p.com
+normally97.com
 notlwkjg8.com
 novostimira.biz
 noxagile.duapp.com
@@ -4600,11 +4608,13 @@ nthaumotzz.com
 ntpyrbdgxzpjxy.com
 nube.pelotapadel.com
 numbers.md
+nuyila-nvp.maraz.tech
 nv0cl4nnq.com
 nvb0nqwjif.com
 nvbrfj.icu
 nvgst8gvjy.com
 nvielkaa.com
+nvskydaro.run
 nwhdrmll9l.com
 nwholf.icu
 nwq7zxf6jt.com
@@ -4703,6 +4713,7 @@ one.fsylr.com
 onelink.appsflyer.com
 onelinksmartscript.appsflyer.com
 onlineapi.youappi.com
+ontontors.com
 onttsrh5i.com
 onzj79fce.com
 ooqvye17t.com
@@ -4812,6 +4823,7 @@ partnership75.com
 pasta.esfile.duapps.com
 patient15.top
 pavdiibdvr.com
+pavirobe.run
 pavoshare.com
 pavxtxikkjrdfy.com
 pb.shuxigua.com
@@ -5252,6 +5264,7 @@ report.appmetrica.yandex.net.iberostar.com
 represent27.com
 reqde.sooplive.com
 requisite57.com
+res.xmoky.tech
 rescission77.top
 reservation35.top
 resource.baomihua.com
@@ -5542,6 +5555,7 @@ snlyplsoli.com
 snmytvt.com
 snowman77.com
 so.auto999.cn
+sober.hely.tech
 socdm.com
 solicitor44.com
 solitaire47.com
@@ -5920,6 +5934,7 @@ tt5omubqh.com
 tthelitnfv.com
 ttimhethzm.com
 ttkxny.com
+ttqvocud.com
 ttzerqriro.com
 tu1500919341.cc
 tu2024020388.com
@@ -6157,11 +6172,13 @@ v3ekghfm2l.com
 v3pnvck24.com
 v4hxv1tw0.com
 v4ox630nia.com
+v4xu4huain.com
 v533u5akce.com
 v53groc9v.com
 v5rv8mnfk.com
 v62hjyw4o.com
 v700rtlhd.com
+v7d73e21yj.com
 v7mf6q1mx.com
 v84tz11w7.com
 v85ps46o4.com
@@ -6501,6 +6518,7 @@ wuliao.chzsport.cn
 wuliao.epro.sogou.com
 wuliao.juqingba.cn
 wuos2fhox.com
+wuq8jsvy8u.com
 wvrp.cn
 wvuiaqx.com
 wvxi9jbnt.com
