@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-18T22:19:00Z
+# 生成时间：2026-12-19T21:35:55Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 919 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 156 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5947 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5956 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7089
+# 条目数：7098
 
 002777.xyz
 003store.com
@@ -353,6 +353,7 @@
 2r1jqii2c.com
 2r2zhs64a7.com
 2s5rm8cz8p.com
+2s834jr0a.com
 2top98spp.shop
 2u2wyftqmr.com
 2vcb9onxjm.com
@@ -920,6 +921,7 @@
 9a4v0clpi.com
 9bialak0c.com
 9ck9umcyvt.com
+9ckex7lxg.com
 9dehzr5d2i.com
 9dl3w12u5.com
 9e09x6pgkh.com
@@ -1873,6 +1875,7 @@ ble7orbnz.com
 blhkzjnamvlxxg.com
 blink.fra-01.braze.eu
 blogads.com
+blossomfx.cn
 blowlamp38.top
 blowlamp65.com
 blueduckredapple.com
@@ -4316,6 +4319,7 @@ mixpanel-proxy-ivbdkvonca-uc.a.run.app
 mixpanel-proxy.ted.com
 mixpanel.tigocloud.net
 mj2fdb4kdq.com
+mjcnps2nd.com
 mjf6aq4jua.com
 mjpauup21.com
 mjursnb.com
@@ -4527,6 +4531,7 @@ news.fangdaijisuanqi.com
 news.jiukang.org
 news.qcyz.cn
 newsnet.in.ua
+newspaper65.com
 nexac.com
 nextacdn.top
 nfrvficeao.com
@@ -5105,6 +5110,7 @@ qh7ptb6mc.com
 qhaelqata.com
 qhangrotl.com
 qhcwyitm.sdk.dk
+qhdjhsc.com
 qhirlilzda.com
 qiey8zrxz.com
 qifacaisklop.com
@@ -5149,6 +5155,7 @@ qphlllvgt.com
 qpvrutah.com
 qq2tdd0xx.com
 qqhuhu.com
+qrh7yf3hj.com
 qrumphathu.com
 qrzwjfq.xyz
 qs2zdat2pi.com
@@ -5926,6 +5933,7 @@ tsaor7o1e9.com
 tsdtvcx579.com
 tshnjvgecwtbzk.com
 tsjt0k8wa.com
+tskmnawb.com
 tslkd9ygnh.com
 tt.biquge.la
 tt123.eastday.com
@@ -6613,6 +6621,7 @@ xdyn03120jy.com
 xdyn03121jy.com
 xdyn03130jy.com
 xdyn03131jy.com
+xe9plzebu.com
 xeb3x4yj4t.com
 xejaxlfypblfvg.com
 xenlzn.icu
