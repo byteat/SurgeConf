@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-19T21:35:55Z
+# 生成时间：2026-12-20T21:51:13Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 919 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 156 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5956 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5967 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7098
+# 条目数：7109
 
 002777.xyz
 003store.com
@@ -187,6 +187,7 @@
 136ckqmwc.com
 137ioe2krr.com
 13afemc28.com
+13ymospvsp.com
 148a0hqnen.com
 151xrobgqz.com
 15mxfnk6sw.com
@@ -584,6 +585,7 @@
 5edrgrnqg.com
 5enhjla7z.com
 5eyal1g5a9.com
+5ez1vpzobv.com
 5f1qyi04vz.com
 5fth4fidc4.com
 5hdz1gnue.com
@@ -845,6 +847,7 @@
 8fdmj67f5e.com
 8feichai.com
 8fjklyd4os.com
+8ftw3tdxgs.com
 8g2a7mifv.com
 8gptk28oag.com
 8h6oiw0uo.com
@@ -1906,6 +1909,7 @@ bowo666.com
 bp44bqnvdb.com
 bp8mct71pn.com
 bphzzzguoqrnxu.com
+bpk4w2ulox.com
 bpucmkg.com
 bqmbcznkaz.icu
 bqplydkjst.com
@@ -2552,6 +2556,7 @@ drudgery89.com
 ds.ruanwengfa.com
 ds1.kaijia.com
 ds8k3y2d5n.com
+dsaki8cere.com
 dsg.sc.omtrdc.net
 dshsnxfcjwdhpe.com
 dsm3y3tl4.com
@@ -3410,6 +3415,7 @@ hqfhspz.com
 hqo0k12qs.com
 hqvldtiayuvrho.com
 hqvrvageaf.com
+hr9ybtxgwv.com
 hrhojxbkc2.com
 hrmwxu.com
 hrro55g56.com
@@ -3641,6 +3647,7 @@ irq0ql8or.com
 iry7addri8.com
 is16yobjh7.com
 is5qd8sk7a.com
+isrh8hj675.com
 isthmus08.top
 isthmus72.com
 itadapi.ithome.com.tw
@@ -3755,6 +3762,7 @@ jkpzthxjt.com
 jlpfbhmefcthbk.com
 jlulrz094u.com
 jm3uvitq0.com
+jmg2fg667l.com
 jnes2uutqu.com
 jnlenb.icu
 jnno9y1a9.com
@@ -4493,6 +4501,7 @@ nasimobi.com
 native.cli.bz
 nativead.s3.amazonaws.com
 nativex.com
+nauseated06.com
 naverpa-phinf.pstatic.net
 naxqhla.com
 nb4ds7c13d.com
@@ -5362,6 +5371,7 @@ rstqbtoqrxbvpk.com
 rt.applovin.com
 rt36a6gqfk.com
 rt5x78mhcq.com
+rt6zaunou7.com
 rta4z4ncsl.com
 rtapi.abbi.io
 rtax.criteo.com
@@ -5874,6 +5884,7 @@ tnz8mdste.com
 tnze.cn
 toaadwh.icu
 toaster22.com
+tobjobbnmi.icu
 tocologist44.top
 tofqldmutnvdda.com
 togothermany.com
