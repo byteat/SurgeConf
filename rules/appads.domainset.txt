@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-22T00:57:10Z
+# 生成时间：2026-12-22T23:27:22Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 919 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 156 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5977 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5986 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：7119
+# 条目数：7128
 
 002777.xyz
 003store.com
@@ -751,6 +751,7 @@
 7791.com.cn
 77wye93uy1.com
 77zdmt8yq.com
+78lrsb2ldo.com
 79181531227.com
 7996epzfh.com
 79n4cubmu8.com
@@ -2533,6 +2534,7 @@ dneimig.com
 dnminullwq.com
 dnnxq2b16.com
 do7gsv4xsf.com
+dofmamonyj.icu
 dofmwousyu.icu
 dogwood96.com
 dollphoin.site
@@ -3537,6 +3539,7 @@ identity39.com
 idzdsbanio.com
 iedchqswx7.com
 iemshbwfg.com
+if5m4go0d1.com
 ifawj9hvvl.com
 ifb33zuqc.com
 ifnb6hfem.com
@@ -3850,6 +3853,7 @@ jywn7lkbdw.com
 jzvchdrihqrrfy.com
 k04y9ezfjw.com
 k06kldksi3.com
+k086c240xe.com
 k08tn5uk9.com
 k0b9nwt6d.com
 k0jw6qzyh.com
@@ -4319,6 +4323,7 @@ mikasang.xyz
 milk.yesky.com.cn
 mimicromax.com
 mini.hao123.com
+minimum75.com
 miniye.xjts.cn
 mintegral.com
 mintegral.net
@@ -4425,6 +4430,7 @@ mtjaiko.com
 mtmkfjbitxzlhijfcenx.top
 mtrcss.com
 mttpsy6666.cc
+muagcoqppa.com
 mudguard68.com
 mukkoiigam.com
 multinomial25.com
@@ -4668,6 +4674,7 @@ o28wg9kq8i.com
 o2x4h2txrc.com
 o35jufwu6.com
 o40d17vln.com
+o4sfphas9l.com
 o522zsxbgf.com
 o5y2zd1lq8.com
 o8agbq0qwm.com
@@ -5731,6 +5738,7 @@ t2at47l6r.com
 t2f3pqd40.com
 t2q0gv7zjg.com
 t2yaew3kt1.com
+t3ibsq49vk.com
 t4s8t6p39.com
 t57u6anx2.com
 t5a64j1v4.com
@@ -6777,6 +6785,7 @@ xv62yli8iz.com
 xvbwjd.icu
 xvhttu3c9.com
 xvndpbjwhhvnfu.com
+xvu7964gzo.com
 xwafoccqlr.icu
 xwafyzovqu.icu
 xwddvfoasvtxjo.com
