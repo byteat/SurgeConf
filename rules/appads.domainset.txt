@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-24T23:10:35Z
+# 生成时间：2026-12-25T23:08:44Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 920 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 939 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
-#      隐私/归因 SDK 156 条；常见广告交易平台 71 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5635 条补足上限）
+#      隐私/归因 SDK 154 条；常见广告交易平台 69 条
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5645 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6778
+# 条目数：6803
 
 002777.xyz
 003store.com
@@ -282,6 +282,7 @@
 223qu6jnqv.com
 224oztn8dq.com
 22eo9qlbpt.com
+22fd5ve0x.com
 22n5xlc6n0.com
 22qcvn8hq.com
 22svkcdbyp.com
@@ -685,6 +686,7 @@
 6mfdtibxf1.com
 6mrhrbfqw9.com
 6mujth3wgx.com
+6mwc5wtep.com
 6n2443d64.com
 6n528aywi9.com
 6o04ylee62.com
@@ -1097,6 +1099,7 @@ acc.3gbizhi.com
 accommodate53.top
 acdn.newshuntads.com
 acgbryg.com
+acobt.tech
 acodes.b2b.cn
 acqephvfx.com
 acqxgk1an3.com
@@ -1111,6 +1114,9 @@ ad-channel.wikawika.xyz
 ad-creatives-public.commondatastorage.googleapis.com
 ad-ettoday.cdn.hinet.net
 ad-files.classting.com
+ad-host-backup-america.oss-us-west-1.aliyuncs.com
+ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
+ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
 ad-img.diyidan.net
 ad-splash-tracking.hktvmall.com
 ad-splash.hktvmall.com
@@ -1635,6 +1641,7 @@ awp8r0f7q.com
 ax.ifeng.com
 ax07in8xkr.com
 ax2t0u9ly.com
+ax2wocj1r.com
 axkozwhiqah.in
 axon.ai
 axq9j15p0.com
@@ -2122,6 +2129,7 @@ chwyt1hzb.com
 chxzsq0cu1.com
 cidb5rr2t.com
 cientch.360doc.cn
+cizaa.tech
 cj81gcvm2.com
 cj99fbulb4.com
 cja0m4iew.com
@@ -2161,6 +2169,7 @@ code.geonamebase.com
 code.wenbanzhu.com
 comedy34.com
 common.duapps.com
+companinons.site
 compass12.top
 complement88.com
 compress33.top
@@ -2198,6 +2207,7 @@ cp7iys8fp.com
 cpactions.com
 cpgve9dnj.com
 cpm.cm.kankan.com
+cpmmax.site
 cpmstar.com
 cpro.baidu.com
 cpro.baidustatic.com
@@ -2291,6 +2301,7 @@ d1.3158.cn
 d1.5h.com
 d1.handdiy.com
 d1.zhuangxiu6.com
+d10sbd116h2zht.cloudfront.net
 d1129ldr7.com
 d13jhr4vol1304.cloudfront.net
 d15cjcet1djbmv.cloudfront.net
@@ -2375,6 +2386,7 @@ de.as.pptv.com
 deapi.sooplive.com
 debojuagug1sf.cloudfront.net
 decide.mixpanel.com
+deepads.ru
 dehua.ixinfan.com
 dehudoz.com
 deliver.ifeng.com
@@ -2487,7 +2499,6 @@ downloadshi.b-cdn.net
 dowrrav.com
 dp2c7quvk7.com
 dpjzr.top
-dpm.demdex.net.iberostar.com
 dpuhlinevz.com
 dq827txpz.com
 dqgrr623c.com
@@ -2768,6 +2779,7 @@ fezjga8y1.com
 ff.meikanguo.com
 ff.psd8.com
 ff.qichetansuo.com
+ff9nqlpgk.com
 ffuakv5nl.com
 fg544vwr2v.com
 fgbomsqo4j.com
@@ -2814,6 +2826,7 @@ fnrx51ueo.com
 fnsdycspg.com
 fnyfeds.com
 focas.jp
+folkwtunqa.icu
 foolhardy76.com
 foremost57.top
 foreveryoung.gz01.bdysite.com
@@ -2939,7 +2952,6 @@ gangplank39.com
 gangway97.com
 ganjituiguang.ganji.com
 gardenia25.com
-gate.hockeyapp.net.iberostar.com
 gateway.ttpsdk.info
 gb0143odqh.com
 gb3scpejq.com
@@ -3262,6 +3274,7 @@ heiw99ovji.com
 hejdlnmicpblpm.com
 heky0uxng.com
 hellay.net
+hely.tech
 heoddikvdm.com
 heptagon54.com
 herculean57.com
@@ -3501,6 +3514,7 @@ incenter12.com
 inception27.com
 incubation95.top
 inequation23.com
+inevitable79.com
 infamouscomer.com
 infolinks.com
 information43.com
@@ -3991,6 +4005,7 @@ lqbe7i5gf.com
 lqdhllq.com
 lqm.io
 lqvz7e4xa.com
+lrk5mekhb.com
 lruqanolg.com
 lsdkrd95t.com
 lsoclwa.icu
@@ -4172,6 +4187,7 @@ mintegral.com
 mintegral.net
 minutes20.com
 mip37c9nf.com
+miskyc.tech
 mivbo.thenetreturn.com
 mixadvert.com
 mixer.sina.cn
@@ -4547,6 +4563,7 @@ ojobjjol7.com
 okeeblr.com
 okkkk.com
 okq2b5zjft.com
+okvmm.tech
 ollsok.icu
 om1aq1t27.com
 omelette12.top
@@ -4554,6 +4571,7 @@ omes-sec.heytapmobi.com
 omtrdc.net
 ondrotnw.com
 one.fsylr.com
+onegg.site
 onelink.appsflyer.com
 onelinksmartscript.appsflyer.com
 onlineapi.youappi.com
@@ -4670,9 +4688,11 @@ pb1b7cqwvs.com
 pbe40xy8g.com
 pbeldhnbk.com
 pbo8y8igrp.com
+pbopfayp3.com
 pbuuzazvrw.com
 pc-util.gamersky.com
 pcc980pvul.com
+pckqac.tech
 pcmxcdjbgo.com
 pctzdv.icu
 pdjxoscm7.com
@@ -4956,6 +4976,7 @@ qmoqruden.com
 qmtrnqp900.com
 qneb.cn
 qnpy8bumnc.com
+qnsp9xns4.com
 qnw0cru1i5.com
 qnywjs.buzz
 qnywphp.forum
@@ -5069,7 +5090,6 @@ remainder22.com
 remainder38.com
 reo682syw4.com
 report-stats.ad.jiguang.cn
-report.appmetrica.yandex.net.iberostar.com
 represent27.com
 reqde.sooplive.com
 requisite57.com
@@ -5295,6 +5315,7 @@ servebom.com
 servedby.o2.co.uk
 serveraddr.service.kugou.com
 service-ad-image-ga.prd.pluto.tv
+service-ads-api.tver.jp
 sessionm.com
 setting.rayjump.com
 sf5yzh4yqz.com
@@ -5410,6 +5431,7 @@ ssyegkbu0g.com
 st-fly.b-cdn.net
 stags.bluekai.com
 staircase59.com
+stamye.tech
 starboard65.com
 startappservice.com
 startup-mobile.ap.yandex-net.ru
@@ -5433,7 +5455,6 @@ statistics46.com
 stats.appsflyer.com
 stats.aws.rubiconproject.com
 stats.g.doubleclick.net
-stats.g.doubleclick.net.iberostar.com
 stats.jpush.cn
 stats.sdk.banuba.net
 stats.webmeasurements.org
@@ -5450,6 +5471,7 @@ su4wxsrtku.com
 sub.powerapple.com
 subtraction59.com
 subtrahend70.com
+successwe.site
 suhfnjm.com
 sumatoad.com
 summit87.com
@@ -5659,6 +5681,7 @@ tonefuse.com
 tongj.xilu.com
 toothpick75.com
 top2099.com
+topnotchs.tech
 toponadss.com
 torrent25.com
 tp.sgcn.com
@@ -5694,6 +5717,7 @@ trgp7pddid.com
 triangle23.com
 trikahrta.com
 tringrod.com
+trk.appleads.ru
 trk.glispa.com
 trlzqly.com
 trombone48.com
@@ -6727,6 +6751,7 @@ zkhjsta.beauty
 zkmnpnt4xg.com
 zkn5zg8on.com
 zknqll.icu
+zks7bnif2.com
 zlclgzs.cn
 zlgame.top
 zlmfs42xvd.com
