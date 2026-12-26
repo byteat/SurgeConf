@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-25T23:08:44Z
+# 生成时间：2026-12-26T22:15:45Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 939 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 154 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5645 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5657 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6803
+# 条目数：6815
 
 002777.xyz
 003store.com
@@ -476,6 +476,7 @@
 4d9f09z8c.com
 4djkbk96r4.com
 4e0jpheoi1.com
+4ejx0m68ka.com
 4eyn3s9wj.com
 4f1z98lfk.com
 4f8g9foqwy.com
@@ -887,6 +888,7 @@
 956uhpwsk.com
 95d684gnf.com
 95ktftpt6.com
+95m7senopw.com
 9613gwqee.com
 96382zubo66756.com
 96fb5jhkn3.com
@@ -951,6 +953,7 @@
 9vmbje748.com
 9wkvbvm90.com
 9xxne23lm.com
+9xya5lr3o.com
 9yspkomgq.com
 9z6p1shhsh.top
 a.10tianqi.com
@@ -1386,6 +1389,7 @@ aexoao7lg6.com
 af1tsjdta.com
 afafb.com
 affection28.top
+afkfolvy.cn
 afp.chinanews.com
 afqgqg4e.com
 afrlodurf.com
@@ -2356,6 +2360,7 @@ daima.ijq.tv
 daima.yggk.net
 daima.ysdui.com
 daiwofei2019.top
+dalrltdnc6.com
 dan4irc1i.com
 danpy3riac.com
 data-optout-service.uca.cloud.unity3d.com
@@ -3293,6 +3298,7 @@ hhba03211kdh.com
 hhba03221kdh.com
 hhba03230kdh.com
 hhulzh.tapada.ru
+hhv2yvch1v.com
 hi.xiunm.cn
 hi.xiunm.com
 hi2gmx3e1.com
@@ -3321,6 +3327,7 @@ hokkid5.com
 holder.com.ua
 holmesmind.com
 holxlriacffphq.com
+honeymoon25.com
 horribletrainer.com
 hotapi-va.isnssdk.com
 houotgk3m.com
@@ -4315,6 +4322,7 @@ myiqvn5w3.com
 myunion1.qm120.com
 myunion1.tupians.com
 mzb60mu3z7.com
+mzt92iv8dt.com
 mzuwfvo2e.com
 mzzueflt.com
 n.baminw.com.cn
@@ -4551,6 +4559,7 @@ oh4jvaxpas.com
 ohdaqtkuvnt.in
 ohlanaizn.com
 oi0wm8b09.com
+oibpawormg.com
 oit9wnhrp.com
 oiu132jhz.com
 oj1boygkz.com
@@ -4614,6 +4623,7 @@ overflow33.com
 overnight22.com
 overture34.top
 ovgadhtcyvak.in
+owpey1jjvm.com
 owqbirykia.com
 owvqpfbrrk.com
 ox3e5wyy79.com
@@ -6209,6 +6219,7 @@ wbmbr16tt.com
 wbraekvint.com
 wc6y3nrv7g.com
 wc74aa875.com
+wckotr.com
 wcp.taobao.com
 wcu79k85a.com
 wcx3gf.site
@@ -6458,6 +6469,7 @@ xnm4x0ali.com
 xnnz4zl7q.com
 xo2ra1fu7.com
 xo60kab7yv.com
+xoafgponwe.icu
 xommzrn.com
 xopldz.icu
 xoqloz3tk.com
