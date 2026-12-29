@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-29T02:02:27Z
+# 生成时间：2026-12-29T23:52:27Z
 #
 # 来源分层（按优先级）：
-#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 939 条）
+#   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 944 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5677 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5692 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6839
+# 条目数：6859
 
 002777.xyz
 003store.com
@@ -63,6 +63,7 @@
 0e9knynfb.com
 0elq99i0w.com
 0etmx4b4o.com
+0f8zvjr1i.com
 0fs3mb0hh7.com
 0fs6pe6w0j.com
 0grzr3u2t.com
@@ -783,6 +784,7 @@
 7s8z7w24u.com
 7tbs5iz3q6.com
 7tshsz6k1.com
+7tze4m2zx.com
 7u7jwonbf.com
 7ue931y0gn.com
 7usgqu07mk.com
@@ -1072,6 +1074,7 @@ aar2axdd3.com
 aatkit.com
 aaxggkj.com
 ab.cnbanbao.com
+ab.hc23.com
 ab.rejushe.com
 ab1bhie0c.com
 ab3de9.gamersky.com
@@ -1378,6 +1381,7 @@ adx-os.bridgeoos.com
 adx-sg-req.bridgeoos.com
 adx-tk.rayjump.com
 adx.36kr.com
+adx.frumdle.com
 adx.mala.cn
 adxcorp.kr
 adz.mobi
@@ -2316,6 +2320,7 @@ d13jhr4vol1304.cloudfront.net
 d15cjcet1djbmv.cloudfront.net
 d19xf4taj229i8.cloudfront.net
 d1tru86qrby720.cloudfront.net
+d1w62cjqn.com
 d239g0z67jcted.cloudfront.net
 d2c1htpgj.com
 d2nrdy2pg3k168.cloudfront.net
@@ -2863,6 +2868,7 @@ fqthetotf.com
 fqwv7k7ex.com
 fraction05.com
 fracture46.com
+fragrance96.com
 free-cdn.oss-cn-shanghai.aliyuncs.com
 freesia45.top
 freewheel-jitt.sanoma.fi
@@ -2878,6 +2884,7 @@ frustum77.top
 frzlftr9y.com
 fsfptzxqdvvnze.com
 fsmnmorgb.com
+fspglsm.com
 fsuooh.cc
 fsxpdfugtwrzde.com
 fsxqfjkg.com
@@ -3328,10 +3335,12 @@ hl.dyq.cn
 hlbitfukldzbrk.com
 hlq07cj71c.com
 hluraiwoy.com
+hlzmour.com
 hnlghkmp.icu
 hnveehmeh.com
 hoamt60fa.com
 hoeishbniy.icu
+hoeishbniy.top
 hohmanrtit.com
 hokkid5.com
 holder.com.ua
@@ -3478,6 +3487,7 @@ ii1.chajiaotong.com
 ii4mju7bta.com
 ii632z81q4.com
 iia1.pikacn.com
+ikldjra.com
 iklparx8i.com
 ikr42qvlg.com
 ikuaiquwan6.com
@@ -4354,6 +4364,7 @@ n0zwlat83.com
 n12rk1r9h.com
 n152adserv.com
 n1yy6blznk.com
+n205l0wlt.com
 n2bqyqg5u3.com
 n2ivsbik2.com
 n2m8u4ae9.com
@@ -4537,6 +4548,7 @@ o4sfphas9l.com
 o522zsxbgf.com
 o5y2zd1lq8.com
 o8agbq0qwm.com
+o8aztu8uc.com
 o9gvxuj9t6.com
 o9m5znv8ta.com
 oa83fs5udz.com
@@ -4679,6 +4691,7 @@ p5si0mu8u7.com
 p5y45sk1v3.com
 p66jed4iv.com
 p6kw8oizo.com
+p6p5ux6ki.com
 p6q6qpze3f.com
 p74ugyuur.com
 p78vz5tcho.com
@@ -5214,6 +5227,7 @@ rtax.criteo.com
 rtb.appbid.com
 rtb.julang.taobao.com
 rtb.nefta.app
+rtbai.com
 rtblab.net
 rtdjpmi.com
 rthijnsymshxxi.com
@@ -5452,6 +5466,8 @@ ssp.mediation.trnox.com
 ssp.moeli.net
 ssp.otm-r.com
 ssp.qq.com
+ssp.taxsdk.com
+ssp.taxsdkgo.com
 ssp.zf313.com
 sspapi-prd.samsungrs.com
 sssvd.china.com
@@ -5585,6 +5601,7 @@ tasgxk4ia6.com
 taunphoik.com
 taurus.iad.appboy.com
 tawjmkk1p6.com
+taxssp.com
 tb1mdkeni.com
 tbiwtech.com
 tbthrfrgkqltpw.com
@@ -5990,6 +6007,7 @@ v1.kwpewga.cn
 v1.phb123.com
 v1.taksh.cn
 v1.wphonelife.com
+v13hm902a.com
 v15j7fju9.com
 v16-ad.byteoversea.com
 v2bo21e4k.com
@@ -6060,6 +6078,7 @@ vgtmosn.com
 vhdvjc.com
 vhjjbdxycpdfrg.com
 vhk1icmps.com
+vhmrgc9ve.com
 vhwrju18p.com
 vhxahf.icu
 vid12031hl.com
@@ -6807,6 +6826,7 @@ zolcot122t.com
 zoly.tech
 zoom.zshu.net
 zotdqyanon.icu
+zotduwunoc.icu
 zp8roiukic.com
 zpgb.cn
 zptfrxoaumxhnu.com
