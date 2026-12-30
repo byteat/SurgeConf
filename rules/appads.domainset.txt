@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-29T23:52:27Z
+# 生成时间：2026-12-30T23:54:13Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 944 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5692 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5701 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6859
+# 条目数：6868
 
 002777.xyz
 003store.com
@@ -33,6 +33,7 @@
 03in08p3r1.com
 03mhpavj25.com
 03mnj87wir.com
+03stxs0k92.com
 049bv1hdzn.com
 051ss3usg.com
 063rpyn37z.com
@@ -223,6 +224,7 @@
 1hkhec0jk0.com
 1hmklj60i.com
 1hotu9uyll.com
+1i6h3c0gnw.com
 1iuh5l.com
 1iw9r46xh5.com
 1j397opcuw.com
@@ -2698,6 +2700,7 @@ et-code.ru
 et3lc8yoe.com
 etargetnet.com
 etff5y04k.com
+etiquette33.com
 etjkljs.beauty
 etl.tindersparks.com
 etqu.cn
@@ -4392,6 +4395,7 @@ nahdlvqwqkzxby.com
 nahg4lhbr.com
 nanigans.com
 nannvshuo.com
+naqcghaj5w.com
 nar17stuqf.com
 nasimobi.com
 native.cli.bz
@@ -4690,6 +4694,7 @@ p5regbg09.com
 p5si0mu8u7.com
 p5y45sk1v3.com
 p66jed4iv.com
+p6cjje4bpy.com
 p6kw8oizo.com
 p6p5ux6ki.com
 p6q6qpze3f.com
@@ -5191,6 +5196,7 @@ rnrjpr8gc.com
 rnzmwexic.com
 robin-flow.com
 rofnjd.icu
+roilesonuz.icu
 roj7ah16d.com
 romwdc1mv.com
 ronfjvonmo.com
@@ -5993,6 +5999,7 @@ uxjw.cn
 uxkjxzq7wh.com
 uxnsiyuew.com
 uxtlrah.com
+uy2453txem.com
 uyfv.cn
 uyux77jurw.com
 uzhrtuyij.com
@@ -6506,6 +6513,7 @@ xlx2ddw4f.com
 xmggucgmy.com
 xmgi1tqka.com
 xmm.wxc.cc
+xmsv803b0q.com
 xn--2ss830adjbqy7h.xn--fiqs8s
 xnemz1rc5j.com
 xnm4x0ali.com
@@ -6594,6 +6602,7 @@ y3yuih3s1.com
 y40milgijh.com
 y4g8fgj6ra.com
 y55lspa2v6.com
+y5ey2l5686.com
 y66xvgo5i.chuimg.com
 y6a7ap3io3.com
 y6p7022ep4.com
