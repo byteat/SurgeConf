@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-30T23:54:13Z
+# 生成时间：2026-12-31T23:49:41Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 944 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5701 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5712 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6868
+# 条目数：6879
 
 002777.xyz
 003store.com
@@ -2069,6 +2069,7 @@ cbjk6j85d.com
 cbjs.baidu.com
 cboufsrelp.com
 cbqh4uqmzm.com
+cbrbbe4dv.com
 cbxp9xqbnh.com
 cc.8181zx.com
 cc.xiaodapei.com
@@ -2441,6 +2442,7 @@ dilsnzgygszpla.com
 dinatoikw.com
 dingbu.bj.bcebos.com
 diouidlf98.com
+directory88.com
 disability29.top
 disentangle56.top
 dishwasher46.com
@@ -3448,6 +3450,7 @@ i5rd6bukys.com
 i5rp73ne9h.com
 i6nnwepgm.com
 i7bqmgn87.com
+i7ehpuusw.com
 i7kawpnwhb.com
 i7xkqmhjw.com
 i82jic36v.com
@@ -3943,6 +3946,7 @@ legislator85.top
 lel704cjev.com
 lelzbtm2o.com
 leotard54.com
+leqeitdrii.icu
 letvdbrwhbnhrs.com
 lezplamgzs.com
 lf-static.tiktokpangle-cdn-us.com
@@ -4189,6 +4193,7 @@ mg.32r.com
 mg.glwxw.net
 mg.xhkvff.cn
 mg0pfou5o.com
+mg2pevzr4.com
 mgage.com
 mgfikuktpi.com
 mgky6yjwq.com
@@ -5036,6 +5041,7 @@ qs2zdat2pi.com
 qsjdi1vyq.com
 qsne.cn
 qt4wieces3.com
+qtcqacxq.cc
 qtevriko.com
 qttroiey.com
 qty00vcqh8.com
@@ -5408,6 +5414,7 @@ slm8e8bqh.com
 slprwfs5k.com
 slz99md2o.com
 sm-cloud.yunsafe.top
+smartrecoedge.com
 smarttag.rubiconproject.com
 smashing64.com
 smilered.com
@@ -6413,8 +6420,10 @@ x7weiubb2f.com
 x8s007rgs.com
 x8wyxfxul.com
 x94pjnejo.com
+x9flmz1gp.com
 x9flqeptn.com
 xajlxv.icu
+xb5lywbfg.com
 xbam7box6.com
 xbold171e.com
 xbtw.com
@@ -6502,6 +6511,7 @@ xjwhtz7.com
 xjwhtz8.com
 xjwhtz9.com
 xkblzuz.com
+xkfrhal.com
 xkp30u4pxh.com
 xktoy8fub.com
 xkum.cn
@@ -6786,6 +6796,7 @@ zgb6rg0r3h.com
 zgcuq93h5s.com
 zgisp.net
 zgm1.com
+zgqqdllqu.cc
 zgqsc3shr.com
 zgttfnkcztzpjc.com
 zgzxm.weathercn.com
