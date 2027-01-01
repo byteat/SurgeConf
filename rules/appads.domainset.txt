@@ -1,14 +1,14 @@
 # iOS App 专用广告拦截清单（DOMAIN-SET 格式，后缀匹配含子域）
 # 本文件由 scripts/build_appads.py 自动生成，请勿手工编辑。
 # 重新生成：python3 scripts/build_appads.py
-# 生成时间：2026-12-31T23:49:41Z
+# 生成时间：2027-01-01T23:58:13Z
 #
 # 来源分层（按优先级）：
 #   1. AdGuard Mobile Ads filter — filters/11.txt（全量收录，共 944 条）
 #      移动端第三方广告网络，本清单的基础层
 #   2. AdGuard Tracking Protection — filters/3.txt（只取子集，未整体引入）
 #      隐私/归因 SDK 158 条；常见广告交易平台 69 条
-#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5712 条补足上限）
+#   3. AdGuard Chinese filter — filters/224.txt（国内广告地址，取用 5726 条补足上限）
 #
 # 处理规则：
 #   - 只接受 ||domain^ 与 ||domain^$third-party 形式；丢弃 URL/路径/通配规则
@@ -18,7 +18,7 @@
 #   - 剔除 Apple 域名与已知会打断支付/登录的功能域名
 #   - 条目总数上限 10000
 #
-# 条目数：6879
+# 条目数：6893
 
 002777.xyz
 003store.com
@@ -186,6 +186,7 @@
 13afemc28.com
 13ymospvsp.com
 148a0hqnen.com
+151hu9et2.com
 151xrobgqz.com
 15mxfnk6sw.com
 165tchuang.com
@@ -572,6 +573,7 @@
 5cyqzktkwh.com
 5dfiuae82.com
 5dycay3rr.com
+5e0styd60.com
 5e2hf0q3a.com
 5e770lhs7b.com
 5e9rwtjh1s.com
@@ -1566,6 +1568,7 @@ api3.branch.io
 apis.appnxt.net
 apis301.com
 apishow.babybus.com
+apkmotzux.com
 apmcx60sm5.com
 app-ads-services.com
 app-measurement.com
@@ -2205,6 +2208,7 @@ contemplate23.top
 contextualadv.com
 contortionist08.com
 contrive73.top
+convenient74.com
 convergent16.top
 conversions.appsflyer.com
 corkscrew33.com
@@ -2405,6 +2409,7 @@ deapi.sooplive.com
 debojuagug1sf.cloudfront.net
 decide.mixpanel.com
 deepads.ru
+defmsixrof.icu
 dehua.ixinfan.com
 dehudoz.com
 deliver.ifeng.com
@@ -2839,6 +2844,7 @@ flurry.cachefly.net
 flurry.com
 fly0g99vw.com
 flygo.ru
+fmcyjkx.com
 fmnmuuo7c.com
 fmnoaqebhe.com
 fnrvva9u4z.com
@@ -2919,6 +2925,7 @@ fx0blb9zp4.com
 fx455rrt4b.com
 fx8rurzhbf.com
 fxjs.2541.com
+fxuota966.com
 fy1vifdn5.com
 fyaxqe5gn.com
 fyber.com
@@ -3640,6 +3647,7 @@ j5sgdum5n4.com
 j6gi9jgjpb.com
 j7kuo30qtn.com
 j7kv55pr70.com
+j7yfj0pn6.com
 j85izots6.com
 j8n60aooj.com
 jab88.com
@@ -3697,6 +3705,7 @@ jjpp.lmtjapi.com
 jk6wmqcut2.com
 jk8ineoqdj.com
 jke1.jianke.com
+jko6qst83.com
 jkpzthxjt.com
 jlpfbhmefcthbk.com
 jlulrz094u.com
@@ -4463,8 +4472,10 @@ nha1vopn0j.com
 nhgbdjs.com
 nhlrzf.icu
 nhnehvef.icu
+nhu33dnzd.com
 nhuk707eex.com
 nhwqjyn.icu
+nhxtomb39.com
 nickhel.com
 nie8fe9far.com
 niljvt71w5.com
@@ -4536,6 +4547,7 @@ ny2oqsu7et.com
 ny70zesy5v.com
 nycp-hlb.dvgtm.akadns.net
 nyfmjnegeupjxu.com
+nymyxtd.com
 nyv388w6lc.com
 nzht.cn
 nzrdfrlsfrznrk.com
@@ -4707,6 +4719,7 @@ p74ugyuur.com
 p78vz5tcho.com
 p7kgoxrho.com
 p7w3bmhmns.com
+p86ynzme7.com
 p8u.hinet.net
 p8v8ww8rs.com
 p99c3kwxg.com
@@ -5706,6 +5719,7 @@ tkmftc.aotter.net
 tkpenntaispfdm.com
 tkportal.aotter.net
 tkvfayv59.com
+tkwb4poq9.com
 tl9q49ffi.com
 tlgivardfp.com
 tljsxt.icu
